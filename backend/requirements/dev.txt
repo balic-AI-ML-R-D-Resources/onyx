@@ -481,7 +481,7 @@ traitlets==5.14.3
     #   jupyter-client
     #   jupyter-core
     #   matplotlib-inline
-trove-classifiers==2025.12.1.14
+trove-classifiers==2026.1.14.14
     # via hatchling
 types-beautifulsoup4==4.12.0.3
     # via onyx
