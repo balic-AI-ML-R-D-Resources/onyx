@@ -39,7 +39,7 @@ anyio==4.11.0
     #   openai
     #   sse-starlette
     #   starlette
-attrs==25.4.0
+attrs==26.1.0
     # via
     #   aiohttp
     #   jsonschema
