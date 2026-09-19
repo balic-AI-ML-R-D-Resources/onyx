@@ -58,7 +58,7 @@ asyncpg==0.30.0
     # via onyx
 atlassian-python-api==3.41.16
     # via onyx
-attrs==25.4.0
+attrs==26.1.0
     # via
     #   aiohttp
     #   cyclopts
